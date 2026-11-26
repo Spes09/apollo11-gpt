@@ -1,39 +1,8 @@
-:.:.:.?.Y.-.-.-.-.-
 NATIONAL AERONAUTICS AND SPACE ADMINISTRATION
-;.:.. .........
-:::::::::::::::::::::::
-i:_:i:!:i:i:i:i:i:i:i:i
-!:i:i:i:i:i:!:!:i:i:i:i
-!ii!iii!i!i!!!!!i!i!i!i%%%%,
-.:.:.:.:.:.;.:.:.:.;.;.
-iiiiiiii_i_iii!i!!!ii_Apol Io 11 Spacecraft Commentaryi:_:_:!:i:i:i:i:i:!:!:_.:.:.:.:.:.:.:.:.:.:.: .....
-.o%%%%.%._
-oo...%o%%%%%_o.**..,..d
--?:-:-:.:-:.:.;.:.:.;_
- o*%o,n o .o_
-.:.:.:.:.:.:.:.:.:-;-:q
-F:-:-:';':':'?:'?;';
-,.**o,.o*o*,%_
-iiiii_i!i[iiiiiii[iii:[[':,FF:':':';':':':':'I .... % *,1=o%Oo ..% _..-,%-.,.%,,% ,,,,o,o,**.*o,%*,.o,o.**_
-oo,-.-.-.o%*...-
-**-,,%.%-..,_
 ,o.,. ,
-:.:.:.:.:.:.:.:.:.:.:.:_
-:!i_iii!i!!ii_i!i!i!i!!_...
 ..
-. _ ......... ...................... . I-- -- ....................
-:.:.:.?.::::;:::::::: .......... .
-'""'"....... 1969:':':':":':':':':':' July 16 24, .o% I :.:-:.:-::.:.:.:-;.:-;.*** %-...o
-!!!!i!!i!!?!!!i!!!!!!!
-i}iiiiii!}ii ii}ii!ililF:.:.F:-;':';-:':-:': .
-.:.:.;.;.:.:.:.:.:-:.:..,*%o..-....
-:.;.:.:.:.:.:.:.:-:-:.:, .... .....
  _i2""?_V'_ MANNED SPACECRAFT CENTER
 .t:._lr .ous'ro_.'rEx^s
-.:.:::.?.?.'.'.'.:.
-.-.-.?...:...:.-.-.-.
- :.:.:.:.2.:.:.:...:...-
- ,:._..,_.'-'..'.'.'.'.'.'. t
 ._ APOLLO 11 MISSION COMMENTARY, 7/16/69 CDT 7:02, GET T-90 1/1
 PAO This is Apollo/Saturn Launch Control
 T minus i hour 30 minutes 55 seconds and counting. Ail elements
@@ -1595,13 +1564,9 @@ CAPCOM Roger. ROLL 002.5, PITCH 289.3,
 YAW 357.5 and there's also an update - minor correction to
 your attitude for the P-_2. Over.
 SC. . Roger. I'have ROLL 2.5, PITCH 289.3,
-- and YA_, 3_.7._.,_"_O_er.
 CAP_f4_ . Roger. And for your P-52 and optics
 _.. calibration it?'I1 be ROLL 346.5, PITCh345.0, and YAW 007.8.. . -.
- Over. ,, .%p_ m..
 .'. SC :;Roger. 346.5, 345.0, and 7.8 Thank
-,, ' .. you.
- " CAP COM ':: -,_ ,, ? ,Hous _n, r.oge r. Out.
 :_.... ,4.?,,,_CAPCOM Apol_ 11, this is Houston. Over.
  .;".,..:. ,' 'SC "_4_ Roger', go ahead Houston. Apollo i1.
 _' _ CAPCOM '_ Roger. We're going to g_ ahead_nd
@@ -4862,7 +4827,6 @@ would like to get a contact. The last couple of the transmissions
 from the spacecraft has been garbled from especially Buzz. Could
 you both give me a com check over.
 SC Roger Charley, Buzz here. How do you read?
-i 2 3 4 5 - 5 4 3 2 1.
 CAPCOM Roger, you are about 4 by with a slight
 decrease/increase in volume - sort of a weighty volume to it
 ove r.
@@ -6784,7 +6748,6 @@ CAPCOM Hello Apollo i1, Houston. You
 read? Over.
 SC Houston, Apollo 11. Over.
 CAPCOM Roger, 11. Do you read me?
-. O ve r .
  CAPCOM Hello, Apollo 11, Houston. Over.
  SC Stand by, Charlie.
 SC We're going to come out of
@@ -11870,7 +11833,6 @@ SC Houston, Eagle. On secondary
 transmitter receiver and power amplifier, how do you read?
 Over. 1, 2, 3, 4, 5. Over.
 CAPCOM Roger. Reading you 5 by, Buzz.
-How me? 1, 2, 3, 4, 5, 5, 4, 3, 2, 1. Out.
 SC Roger. About the same as
 before. Switching back to primary.
 CAP COM Ro g.
@@ -12061,7 +12023,6 @@ CAPCOM 11154, 20792, 00230. For the LM,
 18995, 02852, 35863. Over.
 SC That's correct for Eagle and
 Command Module. ,.
-CAP COM Rog _ ,..?-'"'
 SC Did _you _e:_the time? We're97:14:20 ....
 CAPCOM Roger, _py_. Eagle, out.
 CAPCOM Columba';and Eagle, LOS for
@@ -15454,7 +15415,6 @@ showing 0.
 ALDRIN I'm a little cool. I think
 I'll (garbled).
 ALDRIN I'm on immediate now Houston, and
-I show 3. 78. 5, 7- -
 CAP COM Houston. Roger. Out.
 ALDRIN And, we'll probably need a
 little (garbled) back location television camera.
@@ -18267,7 +18227,6 @@ COLUMBIA (garbled), over.
 CAPCOM Columbia, Houston, did you call?
 COLUMR IA That's affirmative. I'm calling YOU
 to inclcjf rc about the (garblctl) range, it Is not working.
-( !;.-I rh Led)
 angle. difrerence and (garbled) angle.
 the downlink, but we copied them on the vox.
 minus 06 plus 64 and plus 1-37, over.
@@ -21055,7 +21014,6 @@ OMNI antenna. This is Houston, out.
 SC Hey, Golds tone.
 CAPCOM Apollo 11, Apollo 11, this is Houston.
 Radio check, over.
-(?) (garbled) .
 CAPCOM Apollo 11, this is Houston. How do
 you read, over?
 SC Loud and clear, Bruce.
@@ -22439,7 +22397,6 @@ SC Hey, how's my cinch bugs? How are they
 doing?
 CAPCOM Well, I'm not sure about y.our's but
 I can let you knqw about: my own, and their report isr_'t very
-good. : ''
 PAO Owen Garriott is the capsule communicator
 here in mission control at this time.
 APOLLO 11 MISSION COMMENTARY 7/23/69 CDT 14:12 GET 173:40 516/1

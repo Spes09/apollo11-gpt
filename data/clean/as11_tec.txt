@@ -1,43 +1,3 @@
-!:i:!:i:!:i:Z:!:!:!:i:! _"'_?'t*.-.%*,%. %%,.- %.
-,..,%%%%%..%..%.
-NATIONAL AERONAUTICS AND SPACE ADMINISTRATION
-i!i!iiiiiiiiWiiiiii
-,%%%.%%-,%%*
-%.......%%o..%o
-%o...o.%.%.%%*
-%-......,..%%--.-%%%..o.%.......
-i:i:i:i:i:!:i:i:i:i:i:i APOLLO 11 ,. .........
-%,%.%-.O._o*...%%%-.%-..-..
- o..-.- ....,
-ii!!iii!i!i!i!i!iiiii!iTECHNICAL A/R-TO-GROUND VOICE TRANSCRIPTIONo..o.-%-,.%....-.%,o-O.o-
-%oj.....,.%.*.o
-!!i!ii_ii!iiiii!iii!iii (GOSS NET 1)..%.-.%.,--..
-..-..-.%%%%..%..-
-%%.-.%- %.-,.......-.%.o.
-.%%..o-.-,%.._
-%.o..-....%o..
-.....,..oo....o%-..oo-..
-!iii!i!iiiiiii!i!iii!i!
-:::::::::::::::::::::::........... Prepared for
-Apollo Spacecraft Program Office
-%%.,%,.%
-iiii iiiii!i i i!iii{!
-;.;.;.;.;.;.:-:.:-;.;.;
-.;.;.:.;.;.;-.;.;.;.;.
-;.;-;.;.:.;.::-:-;-;-;
-ii;i!ii!!!i!ii!i!!!iii.,.%%%,% .%%
-:::::::::::::::::::::::i:i:i:iSi:i3i:i:i:i.:.:.::.:.:::.:.:.:.
-i!!i!iii!ii!i:ii!!!i!ii;-:.;->;-;.;-:.;.;.;.;
-!!iii!iii!i!iiiiiii!i!i
-iii!!ii!i!i!i!i}iii!ili;:: :::;:::::::;:;:;::;. '.;.:.:.:.;.;.;.;.
-X.;-'-'-'""-'"-'
-. c. MANNED SPACECRAFT CENTER
- HOUSTON,TEXAS
-I
-"_ July 1969 ,,
-.::.::.:.:::.:.:.:.
-!:!:!:i:i:i:i::i:i:!:i;;:;:Z:;Z;;;Z:;:;;;;;:
-%%%,.%,.% ,%.
 INTRODUCTION
 This is the transcription of the Technical Air-to-Ground Voice Trans-
 mission (GOSS NET 1) from the Apollo 11 mission.
@@ -66,8 +26,6 @@ subsequent completion of a thought. Two dashes (- -) are used to indicate
 an interruption by another speaker or a point at which a recording was
 terminated abruptly.
 APOLLO 11 AIR-T0-GROUND VOICE TRANSCRIPTION
-(GOSS NET 1) . ':'-_- Tape 1/1
- "'/_ Page 1
 MILA (REV l)
 O0 O0 O0 04 CDR Roger. Clock.
 O0 O0 O0 13 CDR Roger. We got a roll program.
@@ -270,7 +228,6 @@ Subsequent to TLI, there is continuous acquisition
 among Gollstone (GDS), Madrid (MAD)_ and Honeysuckle
 (HSK).
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-GUAYMAS(_;Err)........____
 LMP Cecil B. deAldrin is standing by for
 /
 01 29 27
@@ -344,7 +301,6 @@ the - extend the docking probe, and ready to
 go with the RCS hot fire when you're ready to
 monitor. Over.
 00 01 40 06 CC Roger. Go ahead with the probe, now.
-]'a_e ]]
 O0 O1 40 13 CDR Roger.
 O0 O1 41 33 CDR Okay. We're ready to - for the hot fire
 check when you're ready.
@@ -377,7 +333,6 @@ PO0 in ACCEPT, we have a state vector update
 for you.
 O0 01 44 04 CDR Roger.
 O0 O1 44 17 CDR You have PO0 in ACCEPT.
-(f;o:::;N],_f]) Tape 2/_1
 O0 01 44 19 CC Roger. It will probably be another 10 or
 15 seconds. We're going to go up through the
 Vanguard. When you are ready to copy, I have
@@ -542,7 +497,6 @@ a magnificent ride.
 00 02 53 0,7 CC Roger, ll. We'll pass that on. And, i_
 certainly looks like you are well on your way
 now.
-(r;_f;:]N_I'i) Tape 2/9
 O0 02 53 30 CDR We have no complaints with any of the three
 stages on that ride. It was beautiful.
 00 02 53 38 CC Roger. We copy. No transients at staging of
@@ -593,7 +547,6 @@ O0 03 17 02 CC This is Houston. We copy.
 00 03 17 09 CDR SEP is complete.
 00 03 17 12 CC Roger.
 00 03 17 32 CDR ... and primary and secondary propellaz_t B went
-... SEP.
 00 03 17 _0 CC That was secondary propellant on quad Bravo?
 00 03 17 h5 CDR Quad Bravo, yes. Botk the primary and secondary
 00 03 17 52 CC Roger. We copy.
@@ -923,7 +876,6 @@ stops at 5 plus 42 plus 27. Over.
 00 04 58 26 CMP Roger. Thank you.
 O0 05 00 48 CC ll, Houston.
 O0 05 O0 51 CDR Go ahead, Houston.
-(GOf;.",NE[' ]) Tape 4/4
 t'_e 28
 O0 05 00 53 CC Roger. We now recommend the following attitude:
 roll 307.0, pitch 354.0, yaw 019.5, and the LOX
@@ -1087,7 +1039,6 @@ O0 0', 43 _3 LX Wait one.
 smack in the middle ,i'thc sextant.
 F, 0 _1 j_ qr! Houston. Roger. .(mi.
 Or 0 ;,'5>7 T21 !i. Ready to copy.
-00 0 _5 _i '_" Roger, 11 This ls '_-- _l'7 ' :,l-t!_s-ll-heur:.
 format: 013411 4793, !:_inu._;165 0!!923. Re<rd
 back. Over.
 Of 05 45 57 RP!i Roger. 013h4 4793, _inus 165 0h923. Over,
@@ -1816,7 +1767,6 @@ O0 ll 02 42 CC Roger, ll. Would you hold off on the libel cell
 purge? EECOMM is saying we might not have to do
 that. Over.
 00 ll 02 51 CDR Okay.
-(G(J;:_; fiE'? .I ) qb_pe [3/2
 00 11 03 05 CMP Charlie, the LM/CM DELTA-P is 0.5.
 00 11 03 17 CC Copy. 0.5. Out.
 00 11 03 10 CC Hello, Apollo 11. Houston. We've just decided to
@@ -1895,7 +1845,6 @@ we can see, you're cleared for some z's. Over.
 00 ll 19 57 CC How about a peanut butter and jelly?
 END OF TAPE
 APOl,bO 1] A[N-TO-CROUND VOICN TIRAN,'ICNNWION
-(_1o',',::[,lt:'l' I ) 'l':_no 9/]
 P:l_v' 57
 0{) ? 3(. 3} CC Hello, Apoi]o 11. Houston. I{opo you at'on't, -
 we aren't disturbing you. We'd lit_e }rollto
@@ -2008,7 +1957,6 @@ minus 5.0 percent, minus 4.0 percent, H2 minus
 back our RCS quantities. We got 86 percent in
 Alfa, 87 in Bravo, 88 in Charlie, and 90 in Delta.
 Over.
-(_;_:;:; NI,:T I) J J4,: .J_/3
 00 23 01 37 CC Roger. I copy.
 O0 23 O1 h6 CC And did you copy the waste-water request?
 O0 23 O1 50 CMP Roger. Waste water at - and we got the time on
@@ -2126,7 +2074,6 @@ it was pretty magnificent, and you all are doing
 00 23 18 hO CDR Thank you.
 END OF TAPE
 APOLLO ll AIR-TO-GROUND VOICE TRANSCRIPTION
-((]O_mW_' 1 T_pe ]6/1
 00 23 57 03 CC Apollo 11, this is Houston. Over.
 00 23 57 08 CDR Roger. Go $head, Houston.
 00 23 57 16 CC Roger. Mike, we've got some comments on per-
@@ -2444,7 +2391,6 @@ number 2. SPS/G&N 63059, plus 097, minus 020,
 GET ignition 02644 5792, plus 00118, minus 00003,
 plus 00177, roll 277 355 015, NOUN 44 BLOCK is NA,
 DELTA-V T 00213 003 00168, sextant star 30 2082 370.
-(qO:;,Z HI,,_I' ] TaDe 17/3
 ['al;e 77
 The rest of the PAD is NA. GDC align: Vega and
 Deneb. Roll align 007 144 068. No ullage. LM
@@ -2588,7 +2534,6 @@ the spacecraft ever since.
 01 02 56 14 CC Roger. That agrees with our data.
 O1 02 56 1_ CDR 1.7 millimeters.
 O1 02 56 21 CC Roger. We copy.
-(_,_',,_fJl.:Tl) Ta_e 18/3
 01 02 57 O0 CDR Houston, Apollo 11. We're starting our maneuver
 to PTC attitude.
 O1 02 57 05 CC Roger.
@@ -2813,7 +2758,6 @@ Are you ready to go on with this PTC?
 01 03 31 56 CC Roger. Stand by.
 01 03 32 00 CC We're all set to go, Mike.
 01 03 32 04 CMP Okay. I'll press on then.
-(_;o:',_:NET ) Tape 18/9
 01 03 35 59 CMP Houston, Apollo ll. PTC has started and it looks
 good.
 01 03 36 06 CC ll, Roger. This is Houston. Roger. fn_t.
@@ -2980,7 +2924,6 @@ of the weather isn't wery far west of you.
 01 05 34 ?0 CC Okay.
 END OF TAJ_E
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(;0_;:_ NET 1.) Tape 20/1
 !i'a_e 93
 01 05 58 15 CC Apollo 11, this is Houston. aver.
 01 05 58 22 CDR Go ahead, Houston.
@@ -3155,8 +3098,6 @@ zontal band.
 the banding when - at the same time you do. Over.
 01 07 O0 02 _4P Okay. Would they call it a horizontal waviness,
 instead of banding, maybe?
-rJI j'( rJ; _f, (_C ]tin n,_t, I.alk;n_ t,r_ th_:m dir,_r_t]y. Zta.d by,
-_UZZ. [,_L me _(_(t hcJW I,h,:y _b:;;cr'Jb_* it,.
 01 07 00 i3 CC Goldstone M&0, Houston CAP COMM. Could you put
 the TV guy on the loop, please?
 01 07 00 19 CT CAP C0_, Goldstone. Roger.
@@ -3497,7 +3438,6 @@ the transmissions from the spacecraft has been
 garbled from especially Buzz. Could you both
 give me a COMM check? Over.
 O1 09 52 51 LMP Roger, Charlie. Buzz here. How do you read?
-1, 2, 3, 4, 5; 5, 4, 3, 2, 1.
 O1 09 52 56 CC Roger. You $re about four-by with a slight
 decrease/increase in volume, sort of a wavy
 volume to it. Over.
@@ -3508,7 +3448,6 @@ O1 09 53 12 CC Hey, that's beautiful right there. Thank you.
 How do you read me?
 (GOSS NET l) Tape 22/2
 01 09 53 21 CC Roger. You're five-by. Is Nell on?
-O1 09 53 25 CDR 1, 2, 3, 4, 5; 5, 4, 3, 2, 1.
 01 09 53 27 CC Roger, Nell. You're five-by.
 01 09 59 ll CC Hello, Apollo 11. Houston. We got the network
 all configured for the TV. You can start any
@@ -3694,7 +3633,6 @@ as hewould going into the lunar module, only
 backwards. / _ ,ji
 01 l0 15 57 CC R0ger. _We 'can see Dortions of the LEB _0w.;_ The _
 systems test_'_.met_rpanel", in the lower p,?__t._f. _"_
- the _pic_tp_e,_or _e .dzd h_ve it, an_-,ay._,, ',' _
 01 10 16 39 CMP _ 0kav_ _:A_d't_n [_lrec_$!y beh_d hi's'h,'a_"are our ..,,_
 optic_l[_.i_str_e_ts., the aextant and the telescope
 01 l0 16 19 CC 'R0ge_.' CO[l_y:__ _d_e see the DSKY flashi.ng with _.
@@ -4811,7 +4749,6 @@ DELTA-P. Over.
 02 06 47 14 CMP I read it 158 right now, Charlie.
 02 06 47 17 CC Roger. Thank you much.
 02 06 49 51 CMP Houston, Apollo 11. We're stopping PTC at
-263 ... 0.
 02 06 49 59 CC 11, Houston. You're about one-by on this
 transmission. Say again. Over.
 02 06 50 08 CMP Houston, Apollo 11. Do you read?
@@ -5070,7 +5007,6 @@ toward the Sun.
 dows right toward the Sun - or the LM. Over.
 02 07 40 15 LMP Well, that may be good in some respects, but -
 02 07 40 22 CC We had a view, Buzz, of the utility light
-cord ....
 02 07 40 31 LMP Now let me show you a view looking the other
 way.
 02 07 40 33 CC Roger. And we see right now the utility
@@ -6338,7 +6274,6 @@ onds. Over.
 kGO!;Sl_gT l) Tape 46/5
 02 23 37 13 CC Roger. Out.
 02 23 39 15 CC Apollo 11, Houston. Over.
-0:' ;'_ _9 _'3 (;MI' Go ahead, l[o_uton.
 02 23 39 25 CC Roger. We'd like to do a little CHYO tank
 balancing. So, if you could position the oxygen
 tank number 1 heater switch to OFF and hydrogen
@@ -7012,7 +6947,6 @@ at Maskelyne W, thatls the yaw round checkpoint,
 and Just coming into the terminator. At the
 terminator it's ashen and gray. As you get
 further away from the terminator, it gets to be
-_,.,_s_ _ _ Tape 49/5
 a lighter gray, and as you get closer to the sub-
 solar point, you can definitely see browns and
 tans on the ground, according to the last
@@ -7048,7 +6982,6 @@ stop this so-called ORB RATE that I'm doing.
 03 04 53 51 CMP Okay. And time to stop also, please.
 03 04 53 55 CC Yes, indeed.
 03 04 56 35 CC Apollo 11, this is Houston. Over.
-i'_:::_E'I'1) '[':tL_,'4'_/o
 03 04 56 41 CDR Go ahead, Houston.
 03 04 56 42 CC Roger. We show you, in the flight plan, staying
 in orbital rate until about 79 hours 10 minutes.
@@ -7870,7 +7803,6 @@ AOS - Stand by.
 neuver to P22 attitude at this time.
 03 09 29 35 CC ll. Roger. We copy. Over.
 (r,()f],qNET 1) Tape 52/4
-I'a_,,,;015
 03 09 29 41 CMP Okay. We're noticing _;omewater inside the
 command module for the first time. There's a
 little puddle of it on the aft bulkhead sort of
@@ -8045,7 +7977,6 @@ the high bit rate. It's looking beautiful through
 Goldstone. Giving you a count: l, 2, 3, 4, 5; 5,
 4, 3, 2, 1. Please give us a count. Over.
 03 11 16 04 _ Roger, Houston. Eagle with a count. 1, 2, 3, 4,
-5; 5, 4, 3, 2, 1. Over.
 03 ll 16 15 CC Roger. Stand by. We're reading you five-by. Over.
 03 11 16 23 LMP Okay. I'm ready to go S-baud voice. Over.
 03 ll 16 27 CC Stand by, Eagle. Stand by on step 4.
@@ -8062,7 +7993,6 @@ reading you five-by. Coming with a short count and
 we'd like one back from you. l, 2, 3, 4, 5; 5, 2,
 3, 2, 1. Houston out.
 03 ll 18 28 LMP Roger. Houston, Eagle. You're gorgeous also. l, 2,
-3, 4, 5; 5, 4, 3, 2, 1. Eagle, over.
 03 ll 18 39 CC Roger, Eagle. This is better than the downvoice
 backup. Stand by 1.
 03 ]] 18 55 CC Eagle, Houston. Everybody's happy as a elam with
@@ -8103,7 +8033,6 @@ low bit rate. Over.
 03 11 22 59 CC Eagle, Houston. Could you give me a short count -
 this mode? Over.
 03 ll 23 07 LMP Houston, this is Eagle with a short count. 1, 2, 3,
-4, 5; 5, 4, 3, 2, 1. Eagle. Over.
 03 ll 23 15 CC Roger, Eagle. You're five-by. This S-band voice
 is really beautiful. Over.
 03 ll 23 26 CC And, Eagle, Houston. We'll be standing by in this
@@ -8669,7 +8598,6 @@ you please select S-band voice to VOICE? Over.
 04 00 25 57 CMP Houston, Columbia. Reading you loud and clear.
 How me?
 ((_OSSNET _) Tape 62/2
-l'a_,_2'(
 04 00 26 O0 CC Roger. About three-by, Mike. We've got a lot
 of noise in the background. It's clearing up
 now. Break. Eagle, Houston. Do you read?
@@ -8734,7 +8662,6 @@ computer. You can go back to BLOCK. Over.
 receiver and power smplifier, how do Vou read?
 Over. l, 2, 3, 4, 5. Over.
 04 00 33 21 CC Roger. Reading you five-by, Buzz. How me?
-1, 2, 3, 4, 5; 5, 4, 3, 2, 1. Out.
 04 00 33 30 LMI Roger. That's about the same as before.
 Switching back to PRIMARY.
 04 00 33 34 CC Roger.
@@ -8868,7 +8795,6 @@ PCM data.
 align when you are; and when you're ready, go
 MIN deadband ATT hold.
 ((]O[_[;NET 1) Tape 62/8
-l'a_e :!'(q
 04 Ol 06 50 CMP ()kay. Stand by.
 04 01 08 13 CMP We're minimum deadband, attitude hold.
 04 01 08 21 CDR Okay. Now I need your NOUN 20.
@@ -8971,7 +8897,6 @@ at AOS. Over.
 04 01 31 05 CC Apollo ll, Houston. Thirty seconds to LOS.
 Both spacecraft looking good going ove_ the
 hi11. Out.
-()11 O] 5[_ -- B[,;G1N LUNA[_ REV 12
 04 02 18 21 CC Apollo il, Ilouston. W_'i'c.standing by. ()vei'.
 04 02 19 10 CC Columbia, Houston. Do you read? Over.
 04 02 19 30 CC Eagle, Houston. Do you read? Over.
@@ -9108,7 +9033,6 @@ Diamondback and Sidewinder.
 04 02 42 23 CMP AUTO optics are pointed Just a little bit north
 of crater 130.
 04 0_ 42 _9 CC Roger. Copy, Columbia, Out.
-04 0_ 4_ 33 CMP ...
 04 02 44 15 LMP Houston, Eagle. We are ready to pressurize the
 RCS. Over.
 (GOBS NET 1) Tape 63/7
@@ -9179,7 +9103,6 @@ pitch 007, yaw 0. Over.
 04 02 54 08 CC Roger. Good readback.
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(ql):',:; N[';']' I) Tape 614/]
 PaCe 290
 lilt (J;' _}1 )1_j (:l)lt IJolJ:JLol]_ I'::U_I_:. Afc you z'r:tirJy ['oJ" u:; to ::tar'l,
 thc RC[J checkout now?
@@ -9247,9 +9170,6 @@ _3 04 09 CI{P 358.1.64, 020.73, 359.54. Over.
 O _3 04 2[ CMP That's correct.
 %4 03 04 38 CC Eagle, Houston. We've copied the angl_s and will
 read back if you are ready. Over.
-(c;l_:;:;I_Jl,:l'I) T:q,_'64/
-] '_li'.c, _'_), '
-_))1 ()_ ())1 )1 (fI J]( (_(_ :dlt':Ld.
 04 03 04 48 CC Roger, Neil.
 04 03 04 49 CC For the CM - for Columbia: 35864, 02073, 35954.
 04 03 04 58 CC For Eagle: 30374, 20078, 00053. Over.
@@ -9270,7 +9190,6 @@ got a K-factor for you. Over.
 04 wi 07 00 LMP Roger. Ready to copy.
 04 O' 07 02 CC Roger, Buzz. K-factor coming at you: 90 00 00 15.
 Over.
-0} _ !;7 _ I_,'! Roger. 90 O0 00 15.
 _,_; _, I' 2)! CC Roger. That's good. _at's a good ENTEB there.
 r)Z J9 iq CC Eagle, Houston. We reco_mlend the AGS [nitial -
 Well, we see it comirg up now on the A_S initiali-
@@ -9342,8 +9261,6 @@ r_ _3 28 12 CMP Roger. There will be no television of the undock-
 ing. I have all available windows either full of
 heads or cameras, and I'm busy with otler things.
 04 03 28 19 CC We concur. Over.
-((]O[_L; NI':'i) l) Ta.p t_)l/t_
-]','/_ o ','Oq
 04 03 28 23 CMP Okay.
 04 03 28 24 CC And, Eagle, Houston. We'd like you te select
 aft OMNI now. It will be good for both LOS and
@@ -9359,7 +9276,6 @@ AOS. Over.
 (EAG LE )
 04 04 18 03 CC Roger. How does it look, Neil?
 04 04 18 04 CDR The Eagle has wings.
-(EAC,LE)" %
 04 04 18 06 CC Roger.
 02 04 18 08 CDR Looking good.
 (EAGLZ)
@@ -9699,7 +9615,6 @@ Would you please select low bit rate? Over.
 to ignition. Over.
 04 05 24 06 LMP Roger.
 (EAGLE )
-()4 0% 2)1 ()_l ('.(' I,;l_',,l_',, 11,,_lmL_m. ;Ul_ld hy I'o_' my M:lrk.
 ()4 05 24 J_ CC MAI{I(.
 04 05 24 14 CC Twelve minutes to ignition.
 04 05 24 18 IMP We copy.
@@ -9747,7 +9662,6 @@ dar a. Ove r.
 04 06 18 5_ Cf: Eagle, Houston. Did you call?
 }'_ge 307
 04 06 19 05 _3_ Eagle, Houston - Houst,m, ;:sW_ How do you read
-/': _C,LE) now?
 04 06 19 08 CC Roger. Five-by, Neil. We copied up to the AGS
 residuals. Would you please repeat the AGS re-
 siduals in the trim - correction - the Sun check?
@@ -9891,7 +9805,6 @@ OL Ob 35 14 LMP Beta ARM. Altitudes are a _ ttle high.
 (FJ%q!_M) AC voltage now.
 04 06 35 51 C(. Roger,
 04 06 35 52 L,5_? Could be our meter, m_ybe, b;!h7
-(GOS_': NET !) '_'ape 66/6
  ,' 64 0_ 35 5L :;" Stand by, Looki_.,ggo_ ' t _ You're, r,ti]l
 looking good at 3, coming up :minutes.
 04 06 36 13 LMP ... real good .... about on.
@@ -9909,7 +9822,6 @@ _4 06 36 43 LMP Altitude ...
  EAGLE )
 0h 06 37 18 CC Eagle, Houston. You are GO to continue - -
  04 06 37 19 LMP closed GO at 4 minutes.
-._t:__ . EAGLE)
  _ _ '04 06 37 22 CC Roger. You are GO - You are GO to contiaue
 " _y,..?, , powered descent. You are GO to continue powered
 _; des cent.
@@ -9995,7 +9907,6 @@ great.
 -- 04 06 _1 5]- C Eagle, you're looking great. Coming up '_ minutes.
 (GOSS NET 'J) Tape 66/9
 ' UJ_06 I_ 05 _F, Manual attitude control is ga_d.
-j ,., ,_.J_,id)
 04 06 42 08 CC Roger. Copy.
 04 06 42 10 CC Eagle, Houston. You're GO for landing. Over.
 04 06 42 17 LMP Roger. Understand. GO for landing. 3000 feet.
@@ -10023,7 +9934,6 @@ fl 04 06 43:07 LMP 700 feet, 21 down, 33 degrees.
 ' B1 S_ _ 04 06 43 26 I2_P At 400 feet, down at 9.
 I
 "_:' 04 06 43 29 i '; forward.
-', (E,VmE)
 (GOSS NET i[_ Tape 66/10
  Oh 06 h_ '_ _:, 350 feet, down at 4.
  P;AGLE)
@@ -10034,7 +9944,6 @@ I
 04 06 43 46 LMP 300 feet, down 3 1/2, 47 forward.
 ( EAGLE )
 o
-04 O( !_ _ ; LMP ... up.
 'e (EAGLE)
 04 06 43 52 LMP On 1 a minute, 1 1/2 down.
 (EAGLE )
@@ -10045,7 +9954,6 @@ o
 04 06 44 07 LMP 50, down at 2 1/2, 19 forward.
  _ (EAGLE)
 04 06 44 13 LMP Altitude-velocity light.
-,; (EAGLE )
 /,
 04 06 44 16 LMP 3 1/2 down s 220 feet, 13 forward.
 (EAGLE)
@@ -10062,7 +9970,6 @@ o
 (GOSS I_ET -) Tape 66/11
 _'_ge 316
 " O_ 06 4h P ,/vip 100 feet, 3 1/2 do_m, _ ro.r;_'_r_.. Five percent.
-"._-,',GLE)
 o4 o6 44 51 _P ...
 (EAOLE)
 04 06 44 54 LMP Okay. 75 feet. There's looking good. Down a
@@ -10113,7 +10020,6 @@ We're breathing again. Thanks a lot.
 04 06 46 23 CDR Okay. We're going to be busy for a minute.
 (TRANQ)
 04 06 46 25 LMP MASTER ARM, ON. Take care of the ... I'll get
-(T_A_Q) this ...
 04 06 46 38 LMP Very smooth touchdown.
 ; (TRANQ)
 04 06 46 52 LMP ...
@@ -10140,7 +10046,6 @@ CZ?_NQ)
 O_ 06 _8 14 CMP Houston, how do you read Columbia on the high
 (COLUMBIA) gain?
 04 06 48 17 CC Roger - -
-04 '_'. _ LMP ...
 (TRANQ)
 04 06 48 19 CC - - We read you five-by, Columbia. He has
 landed, Tranquility Base. Eagle is at Tranquil-
@@ -10167,7 +10072,6 @@ _ 06 50 28 LMP And do you want V horizontal 5515.27
 04 06 51 04 ?'C Say again?
 (GOSS NET _ Tape 66/14
 _'_ge 319
-_4 06 _J _ ,,MI' Like an AGZ to I'GN[;_Lli,_._.',v,_r.
 Ur_ANQ)
 04 06 51 11 CC Roger. We're standing by for it.
 04 06 51 41 LMP ... quantity ...
@@ -10234,12 +10138,9 @@ thing. They ought to be able to hea__ you. Over.
 04 06 58 48 CDR Thank you. Just keep that orbiting base ready
 (TRANQ) for us up there now.
 q'_ _36 58 55 CMP Will do.
-( C0T,U_ IA )
 04 06 59 19 CC Columbia, Houston. LOS __..} ,', AOS !.!_ -.-,.
 Over.
 04 06 59 32 c_,_, Thank you.
-(GO:;:; rti;'l' _ ) 'l':q.: 66/16
-', .q4_: 3_!1
  04 (J709 4 .C Tranquility Base, HO,_T_;,q. ?_tlyour _:onsumables
 are solid. You're looking _:od in every respect.
 We copy the DPS are venting. Everything is
@@ -10278,7 +10179,6 @@ mile.
 b4 [_7 04 54 CC Roger, Tranquility. We copy Over.
 04 07 05 01 CMP Sounds like it looks ,, ]_.!. _,' ' _r th.,. ;! .'.id
 (COLUMBIA) yesterday - -
-0_ 07 05 02 C_R ...
 (GOSS _ET ].) Tape 66/17
 I:age 322
 04 07 05 01 _;MP - - at that very low S,_l -ag_:e. It looked rough
@@ -10459,8 +10359,6 @@ right there.
 04 07 25 37 CMP Okay. Thank you.
 (COLUMBIA)
 EN_ .:)FTAPE.
-/\l'(Jl,I,<) Ii AII<-'I'(_-(;I,_()IINI_ V()ICi,; 'I'I<AN;;Ct(II"I'ION
-((;(_:;;; NI,:T I) 'J'_q,_, ()'(/I
 04 07 33 16 CC Tranquility Base, Houston. If you want me to,
 I can give you a hack on the mission time,
 every 30 minutes. Over.
@@ -10526,7 +10424,6 @@ E-memory dump.
 04 07 51 41 LMP And we got 1106.
 (Ta_Q)
 04 07 51 43 CC Roger.
-(t;,_;:;:NI:T r) T:_l_,'_'(/
 _ 04 07 52 09 CC Hello, Tranquility Base. Houston. Did I copy
 PROGRAM ALARM 1106 from you? Over.
 04 07 52 16 [_o Roger. That' s affirmative.
@@ -10600,9 +10497,6 @@ it will be 37 minute's;to T3. Over.
 04 08 02 42 CC Stand by.
 04 08 02 46 CC MARK.
 ((;Oti:; NET 5) Tape 6'{/5
-_)}l ()_t ();,)F{ ('.I'. Th irty-:;,,v,m mirmtcs til'l 'P'}.
-t))l (17_ ():' ',I f'lll{ tllz:kV. '['h_ud,. .y()H.
-('['!_[.!,;.)
 04 0_J03 10 CC Tranquility, this is Houston. It's your computer.
 We got the load in. You can start your P57.
 0h 08 03 18 CDR Roger. Thank you.
@@ -10671,7 +10565,6 @@ DAP PAD for you is LM weight 10906. Over.
 over two update for LM position. Over.
 04 08 20 21 CC Columbia, Houston. Over.
 04 08 20 26 CMP Go ahead, Houston.
-((MSS NET [) 'l'ap_b(/l'
 04 08 20 28 CC Roger, Mike. We got an update on the LAT longi-
 tude for the LM, if you're ready to copy. Over.
 04 08 20 36 CMP Go ahead.
@@ -10816,7 +10709,6 @@ tiny crater in that area and marked on it so I
 will be able to have repeatable data, but I was
 unable to see him.
 04 08 42 05 CC Roger. Copy.
-((;(_)t;:_ NI,?I' J) 'i'apc (,'(/.ii
 04 08 46 11 CC Hello, Tranquility Base. Houston. On our DPS
 venting and that fuel problem, our heat exchanger
 is cleared up. We heard that the ice is melted,
@@ -10949,7 +10841,6 @@ perature running low. Request you go to manual
 temperature control and bring it up. You can check
 the procedures in ECS HAL 17. Over.
 rfilr)2 I_ 20 CMl' Eoger, Houston.
-( COl,IJMI;[^ )
 04 09 19 49 CC Columbia, Houston. I have a P22 update for you.
 04 09 19 57 CaMP Columbia. Go ahead.
 (COLUMBIA)
@@ -11024,8 +10915,6 @@ Oh 10 12 55 CC Roger. That's the best type. Out.
 (COLUMBIA) of AUTO into MANUAL, back into AUTO.
 (GOSS NET I) Tape 68/5
 Oh ]0 ]3 q5 CC tlouston. Ro_er. O_t.
-())l I(J :'_' r)6 [J[,_ r}i['.'J.}JY_lJ } I i l,.y I}fJ:;'!, II'r','l,[}'l_ji ,} [ },. I_,'l,._;f * , [,}ii:; ][]
-l]_rjlJ:;_,_;fi. ()V('.r'.
 O)J10 23 05 ChH Go ahead, Houston.
 04 10 23 07 CC Tranquility, this is Houston. We nee,[ a second
 set of PRD readin&s _o that we may eslablish a
@@ -11035,7 +10924,6 @@ rate. Over.
 04 l0 23 30 CDR CDR is reading llO14.
 (TP_WQ)
 04 ]0 23 44 _,_ LMP is reading 09017 and three-quar_e_s.
-(TRf, _Q)
 Oil 10 23 52 CC Tranquility, this _s Houston. We copb_your read-
 ings, Out.
 04 10 29 26 C_,] Houston, Columbia. How do you read on OMNI D,
@@ -11123,7 +11011,6 @@ face checklist at the present time? Over.
 0Ii 10 49 07 LMP Okay. We're a_ the top of page 27.
 f/!_I0 i, 1] CC Roger. Out
 L/ _-.J29 CMP iiouston_ Coitunbia. Over.
-' _iO ':'" _._ 31 CC __.ahead, Co_t rbia.
 04 10 50 38 CMP Roger. I finally got you back on OMNI D. I've
 (COLUMBIA been unsuccessfully trying to get you on the
 high gain, and I've gone COMMAND RESET to
@@ -11265,7 +11152,6 @@ mSgh' as _o!1 iet n22 go at the same time, or
 don't o_ think sc:'
 0h 11 11 24 CC Roger. J f a Jant to go that way, crank it up
 mad then _,ou can drive it a_ound and hook where
-_OU Uz i]%. _% tl.
 04 11 11 33 CMP Okay.
 (COLUMBIA
 04 11 11 35 CC And if you can find the LM, then by _1 means,
@@ -11306,7 +11192,6 @@ goed from down here. Over.
 outlet TEMP? It locks all right up here.
 04 11 21 19 CC Roger, Columbia. During this pass on the
 front side, it looked okay to us.
-((iOSS NR"I' 1) 'l','q_c! b_)/,t_
 tb.tgc 351
 04 11 21 26 CMP Okay. Thank you.
 (COLUMBIA)
@@ -11378,7 +11263,6 @@ my antenna up.
 (TI_ANQ)
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(_;O;;;; _'_,_;'F1.) ' Tape 70/1
 l'a_e 354
 Oh 12 08 13 CDR Okay.
 (TRANQ)
@@ -11603,7 +11487,6 @@ o4122318 CDR GO.
 (TRm Q)
 04 12 23 21 CC Stand by please.
 04 12 23 22 LMP Verify MASTER ALARM.
-(TR Q) ' ,% L %
 04 12 23 26 CDR Pu_hbutt0n !i_ht. RESET.
 04 12 23 _1 CDR **;_ECS cau_tion light and water separation light
 " (TRANQ). ON. Takes a while for the water separator.
@@ -11627,7 +11510,6 @@ O;I12 24 [_0 CDR *## that #*# if, if it's in.
 04 12 25 20 LMP Okay.
 (rRA_Q)
 04 12 25 25 CDR *** both suit isolation valves to SUIT DISCON-
-(rm_Q ) _CT.
 04 12 25 26 LMP I'll get them.
 (TRA_Q)
 04 12 25 28 LMP Got it.
@@ -11684,7 +11566,6 @@ O;I12 24 [_0 CDR *## that #*# if, if it's in.
 04 12 29 00 LMP Sure wished I had shaved last night.
 (TRANQ)
 *** Three asterisks denote clipping of word and phrases.
-(GO,';:; Nt,,_I' l) 'l'_J.[_' 70/10
 U4 12 29 31 L_ *** Got your mikes where you want them?
 (TRANQ)
 04 12 29 42 CDR Roger.
@@ -11748,7 +11629,6 @@ RCU vent window's clear? Over.
 (TRANQ)
 04 12 37 14 CDR Okay.
 (TRAN_)
-04 12 37 L9 _ ...
 (TR*NQ)
 04 12 37 _41 CDR Okay. We can stow this.
 (TRANQ)
@@ -11951,14 +11831,11 @@ to open the hatch when we get to zero.
 04 13 03 52 CDR Push outward. _z
 (T_Q)
 04 13 04 23 CDR Need some light?
-(_Q) , ,_
 04 13 04 26 _' It's unlocked, yes. _,_
 04 13 04 27 CDR Unlocked. ..
-(TRANQ) "_'
 04 13 04 37 LMP That'll be good enough .'_ .d
 (TRANQ)
 04 13 04 40 CDR It '11 pop open.
-(TRANQ) ;,'_:
 *** Thre_ asterisks denote clipping of word and phrases.
 (_;0[_[_'NET 1) Tape 70/18
 04 13 05 23 L_ Get a steady tone in the background?
@@ -12103,7 +11980,6 @@ That's good. Roll left, Good.
 04 13 18 15 LMP That's good. You've got plenty of room to your
 (TR_f_Q) left. It's a little close on the ***
 04 13 i8 28 CDR How am I doing?
-(T___Q )
 04 13 18 29 I_AP YOU re doing fine.
 (TRA_Q)
 Oh 13 18 51 _ Okay. Do you want those bags?
@@ -12166,7 +12042,6 @@ now.
 it's adequate to get back up.
 04 13 23 10 CC Roger. We copy.
 04 i3 23 11 CDR It takes a pretty good little jump.
-(T_U_Q )
 Oh 13 23 25 CC Buzz, this is Houston. F/2 - 1/160th second
 for shadow photography on the sequence camera.
 04 13 23 35 L_iP Okay.
@@ -12335,7 +12210,6 @@ matter to hop down from one step to tle next.
 walking is also very comfortable.
 04 13 42 28 CDR You've got three more steps and then a long one.
 *** Three asterisks denote clipping of words and phrases.
-(f;O:;[; NET ]) Tape 71/2
 Page '_,_2
 04 J3 42 42 LMP OKay. I'm going to l_ave that one foot up there
 and both hands down to about the fourth rung up.
@@ -12436,7 +12310,6 @@ mation_ all LM systems are GO. Over.
 one track.
 *** Three asterisks denote clipping of words and phrases.
 GOSS NET 1) Tape 71/5
-)h ; _, 'j._, )_IJ CJ_}'. },'r)r L_O,_O who h_tvof_ ' L road _h_ _;J :J.ql_, we' ] ]
 road the plaque that',_ on t.h<: front tandinf{
 gear of this LM. Fir._;t there's two hemispheres,
 one showing each of the two hemispheres of the
@@ -12534,7 +12407,6 @@ east.
 0_ 13 59 58 CDR Okay. I'm going to move it.
 *** Three asterisks denote clipping of words and phrases.
 (GOSS NET !) Tape 71/8
-f_)_ iii <)0 I() (_C O_'.a.y. }[,:r'_:".'. :_rlrJ{,i_,'r ?,'_J_ ofl_'.
 04 ]4 O0 23 CC Okay, we got that one.
 04 14 00 29 CDR Okay. Now, this one is right down front, straight
 west. And I want to know if you can see sm angular
@@ -12751,7 +12623,6 @@ still - your toe is still hooked in it.
 04 14 22 46 LMP Yes. It's still hooked in it. Wait a minute.
 Okay. You're clear now.
 *** Three asterisks denote clipping of words and phrases.
-((;O:;:; NET .L) '?ar,(? 7.1/ 14
 04 14 22 51 CDR Thank you.
 04 14 22 55 LMP Now, let's move that over this way.
 04 14 23 04 _ Okay. I've got it.
@@ -13083,7 +12954,6 @@ END OF TAPE
 APOLLO 11 AIR-T0-GROUND VOICE TRANSCRIPTION
 (.SOESNET 1) Tape 72/1
 Page 40h
-rJ4 !'; t[; i _ I,i'4!' L tuq-' ynu'r'_: w.u,tchi:u.': how hard I haw. {,e hi[.
 this ]nfo the ground, to the tta_eo{'about 5 inches_
 Houston.
 04 ]5 15 22 CC Roger.
@@ -13305,7 +13175,6 @@ you now. How do,you read us? Over.
 04 15 56 44 CDR Houston, this is Tranquility. How do you read?
 (TRANQ)
 *** Three asterisks denote clipping of words and phrases.
-(('(J:::; NE'I' ) Tape 72/8
  ':'104_1556 47 CC Tranquility Base, this is Houston. Loud and
 _: clear. How us?
 04 !5 56 53 CDR Loud and clear. We're in the process of switching
@@ -13486,7 +13355,6 @@ Readback. Over.
 04 16 46 45 CC Readback correct. Houston out.
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(GO[:?, NET _ ) tL'apt-_ '[ _/_,
 h_g_' 41o
 Oh 16 47 26 CMP Houston. Columbia.
 (COLUMBIA)
@@ -13596,8 +13464,6 @@ you wanted to load the DAP register 2 011000
 which made sense, and then later to p_teh only
 on quad A, enable all on quad B, and C and D off.
 But you don't want to do that any more, huh?
-OJ.! 17 ]% ;'() (_C (',(_l.rnbitL. Thi:: i:; li_m::t,orl. On .ye,lit' I)Al' I_.ul
-in 1_2. w_,'t'_' r,.q.,t::t, Jn/_ :L (] :md t'C_llr' It::, I.J.t[,
 _s, Oll] I. Or'er.
 04 17 15 34 CMP Okay.
 (COLUMBIA
@@ -13637,7 +13503,6 @@ into PREP for DEPRESS.
 04 17 39 -- BEGIN LUNAR REV 20
 04 17 46 23 CC Tranquility Base, this is Houston. Over.
 04 17 46 29 CDR Roger. Go ahead, Houston.
-('mA_._Q)
 04 17 46 32 CC Roger. On your next depressurization, it's
 acceptable to use the overhead hatch dump valve
 in addition to or instead of the forward hatch
@@ -13663,7 +13528,6 @@ of DATA.
 04 17 50 39 CDR Roger.
 (TRANQ)
 04 17 59 50 CC Tranquility Base, Houston.
-(dOS[; NET I_) Ta. pe '(_/b
 Pa,,;e 421
 04 17 59 59 CDR Go ahead. Tranquility Base, here.
 (TRANQ)
@@ -13887,7 +13751,6 @@ included in the second SRC. Over.
 which I picked up hurriedly from around the area.
 I tried to get as many representative t_rpes as I
 could.
-((;();;;; NI':'I' I 'I'apt]74/5 l";L,_';,t 427
 04 18 37 09 CC Roger, Neil. Next topic here relates to the rays
 which emanate from the DPS engine burning area.
 We're wondering if the rays emanating from the -
@@ -13932,7 +13795,6 @@ rate. Next subject, did - -
 04 18 40 02 CC Roger. Next subject, did either of the solar
 panels on the PSE touch the surface of the Moon
 during deployment? Over.
-((I0', ;t; NI,_I! 1. ) 'l','Lp,_ 71t/_'
 . Page 42/J
 0}4 18 40 19 LMP I think that two corners did touch, since when it
 (TRANQ) was deployed, both of them didn't come out at the
@@ -14025,8 +13887,6 @@ rather large blocks of solid rock perhaps 10 to
 to this football-sized crater from yotu' present
 position? Over.
 (GOSSNETl) Tape74/8 Page 430
-I_)_ /_ h6 25 CDR ] th<mf_h[ w,."d b,' ,'1o_,.: c..mgh s,_ th:fL when w.'
-('I,liANt/) gol. <ul(:;idt. wt, ,'ould :;(,,, il:: rim bru'k Ibc'r<,..
 buL I cou]thtlt. BuL [ dtm't Il:lid. t,hsul, wt.'t',..
 i]lol'e L_lf_li _L tl:tk[' mi]c beyond it. That is. a
 half mile west of it.
@@ -14070,7 +13930,6 @@ REST PERIOD - NO COMMUNICATIONS
 APOLLO 11 AIR-T0-GROUND VOICE TRANSCRIPTION
 04 23 33 -- BEGIN LUNAR REV 23
 REST PERIOD - NO COMMUNICATIONS
-AI'oI,I,() I I AII_-T()-*;I-:_)tJNI) V()ICI,', TI_AN;;CI;II'TIL)N
 (GOSS NET 1) 'l'ap,, 78/1
 05 00 59 04 CC Columbia, Columbia, good morning from Houston.
 05 00 59 12 CMP Hi, don.
@@ -14107,8 +13966,6 @@ plus 16 plus 05 - whoops, okay. Stand by.
 05 O1 02 12 CMP Okay. And I'd like the grid square of this
 (COLUMBIA) crater 130 prime. Over.
 05 O1 02 24 CC Columbia, Houston. Say again about 130 prime.
-' (t:o;;l; NI,:T I) '1':,1,,' '{_/:'
-I':lld_' II _',
 05 O1 02 31 CMP I'd like its grid square, please.
 (COLUMBIA)
 05 O1 02 35 CC Roger. Stand by.
@@ -14262,9 +14119,6 @@ talkback gray.
 vent and it will continue venting. Skip over to
 Surface-61 down there at TIG minus 17.
 05 01 49 10 CDR Roger. I'm there. Go ahead.
-( T_ANQ )
-/(_l);i:_ t_['?l' [) Tap,, '[_V(_
-()50I Ip) .I;' CC Oit?_. Al, '{'J(; mi:nl:_ I'(, th, lvL_. CI_(I I). AC I_(/;: A:
 i_D_ZVOU_ t_AJ_, CLO_E, wait 30 seconds; delete
 PONS: I_I_EZVOUS RADAR, CLOSE; and then add
 UP-DATA LINK switch to VOICE BACKUP. Over
@@ -14774,8 +14628,6 @@ position for lift-off. Over. From page Surface-57.
 05 03 26 01 CC Okay. On Surface-57 there on your VERB 21 NOUN 73
 trunnion, leave it 180; the shaft we'd like 335.
 Over.
-(Gt);:;; NET I) T:U.' 7'_/I ';
-I'n.?_t, 4', '_
 05 03 26 25 LMP Roger. Understand. Shaft 335.
 (TRANQ)
 05 03 26 29 CC Roger. And if the steerable doesn't quite hack
@@ -14812,14 +14664,11 @@ aboard. Is this correct?
 (TRANQ) secondary. The other primary is - out in front
 of the Z - plus - Z pad. Over.
 05 03 32 06 CC Roger. We copy. Thank you.
-o'J o _, _,_ )Il CDI_ l_r,ady ['or I,h_' blln, l_:ltC - -
-('Iq_^N_I.)
 05 03 33 44 I_MP The f'GN'_looks consistent today.
 ( TRANQ)
 05 03 33 47 CC Hey, that's affirmative, by gosh. Looking great.
 END OF TAPE
 APOLLO 11 AIR-T0-GROUND VOICE TRANSCRIPTION
-(GO,';[]N_._1) Tape 80/1
 05 03 44 15 LMP Houston, did you copy NOUN 05, and are you look-
 (TRANQ) ing at 93? Over.
 05 03 44 21 CC Tranquility Base. It's beautiful.
@@ -15170,7 +15019,6 @@ lost data with you.
 (EAGLE )
 05 04 50 29 (COLUMBIA) ***
 05 Oh 50 _5 _ I can't tell.
-( _AOLE )
 05 04 50 54 LMP Okay. Mark Y.
 (EAGLE)
 05 04 51 06 LMP That enough? Beautiful! All zeros. Okay.
@@ -15348,8 +15196,6 @@ Could you confirm that?
 And, Eagle, Houston. Can you give u:_ a burn
 report ?
 Page 1.72
-(_'_ I_'_ )!j O I lU_J' f_,og_:r. [Jt_J.nd by.
-(i,:/_,_;_,j,:)
 O_ 05 _9 24 L_ _ Okay. The CSI burn was on scheduled time of
 (EAGLE) 125 19 3470, 51.5 feet per second was our
 solution. After chasing residuals a little
@@ -15387,7 +15233,6 @@ Columbia.
 (EAGLE) hasn't had much luck with you.
 05 06 02 18 CC Eagle, Houston. Roger. We copy.
 (GOt[_ NET ] ) Tape 81/3
-Il', Ill. 11' :'Il 4!MI' I".:IF.[,'. :,r, y,,ll r,.:.l. I "'I'Y y,,nr Y _h,l'i
 { 1711,llMl_l iX
 05 06 03 29 CDI_ GO ahead.
 05 06 03 30 CMP *_*
@@ -15420,7 +15265,6 @@ EAGLE )
 05 06 10 29 I24P Okay. And what was your CSI - CDH solution,
 EAGLE) Mike?
 *** 2],_reeasterisks dencte clip_in_z of wr_rd:_ _:.,_ r_:r:_:;,:::.
-((1()I;:; NPTI' I) 'l':_p,' 81/4
 I':q.qt' Il'I'll
 05 06 10 43 CMP ***
 (COL IA)
@@ -15457,8 +15301,6 @@ COLUMBIA
 05 06 14 05 LMP Okay. I think you already got the burn time;
 (EAGLE) minus 8.1, minus 1.8, minus 18.2.
 *_ Three asterisks denote clipping of'words and phrases.
-()% ()(, I)l [[) CMl' ()ktl,y. '['h_.l,':: Hr',q,l,y -1,,:.' _U?(-'rrl,-r)'l,. A.,J,
-(Ihfi.IJMhl/_) l',Jr' IJurll I, im,-, ) :;I,i I) h:,.v,, I,t'6 17 )d,.
 05 06 1_ 26 LMP Roger.
 (EAGLE )
 05 06 15 06 CC Eagle, Houston. For warm feeling, we are
@@ -15479,7 +15321,6 @@ the chart.
 05 06 18 49 C_5 Burn complete?
 (COLUMBIA )
 05 06 18 51 CDR Burn complete.
-( _,.C.-._ )
 05 06 18 52 CMP Thank you.
 ( COLOMBIA )
 05 06 19 47 CC Eagle, Houston. When you get a chance, are
@@ -15530,9 +15371,6 @@ o5 06 32 48 LMP Standby.
 05 06 33 15 LMP Go ahead, Mike. What have you got?
 <EAGLE)
 (GOS[] NET ] ) Tape 81/7
-[':l_, _, ll'['[
-41', ,_4, ; ", t'_ _'hl]' I:"[ I_.' ',It',41.
-(_', ,I,ttMl!l t\ )
 05 06 JJ 25 hMl' You're about iL.' ,.;ct!()nd'.t -_-1_-,_LhmJ wt., _u'c.
 (EAGLE)
 05 06 33 29 CMP Okay, fine.
@@ -15567,7 +15405,6 @@ o5 06 32 48 LMP Standby.
 05 06 45 56 CMP Well, to stay on my time line, I should have
 (COI_IJM]zJA) it in the n_xt couple of minutes.
 r_5o(,4_ 07 LI4I' Okay. L_f,r:r;t,;:;t_mate,127 03 39.
-(F,A_;I,_';)
 05 06 48 14 CMP Thank you kindly,
 ( COLUMBIA )
 05 06 48 41 CC Eagle, Houston.
@@ -15591,15 +15428,11 @@ concern with the CO2. Over.
 (EAGLE )
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(qo_; _I,:L' I) _.p_:82/1
-I':tl_(: )1'(9
 05 06 52 51 LMP Mike, you already loaded that time? We've got a
 (EAGLE) final one here.
 05 06 52 58 CMP I've already loaded it. I don't think it'll make
 (COLUMBIA much difference.
 05 06 _3 O1 LMP Rol_cr. Only 9 seconds diffcrcnce.
-( i':Aqi,i'; )
-0% 0(, '_, 0)1 CMl' M()x nix.
 ' COI,tIMJSlA
 05 06 54 06 CC Colm'r,_bia, Houston.
 05 06 54 12 CMP Columbia. Go ahead.
@@ -15626,8 +15459,6 @@ arm your PYRO's at your convenience.
 (COLUMBIA ) attitude.
 05 06 55 58 CDR Okay.
 (EAGLE )
-(I;_)i:_iJi;'L' I) T:,pL'_L"/2
-05 06 _'{ :'() ('_-f J':;L:_J.'_:_Lnd (k:lumbJa,, ]l.,ou:;L,or_. AiL your solutio.:;
 look t_ood to us. Out.
 05 06 58 18 LMP And, Mike, if you want our target DELTA-V, I'll
 (EAGLE) give it to you.
@@ -15695,8 +15526,6 @@ pass to Columbia, we don't have him yet.
 05 08 03 30 _ Okay.
 05 08 03 43 CMP I'm pumpin_ up cabin pressux-e.
 __ i'age)489
-()'_ ()_ ())1 ;'_) CMl' 'l'h:,t wa:; _, f'ulmy o_l_. Yon k_n_w, I dicl_l'L I'_'_'l :L
-:;he)ok, :_ld I t, hou_dlt t,I_[_l_; wc't'c, [_t'_t.by :;t.t,:uiy.
 [ wenL to I{I,;'I![{AC'I'there, and Lhat':; when ali hi, Il
 broke loos_. Were you guys - did it appealr to you
 to be - that you were jerking around quite a bit
@@ -15732,7 +15561,6 @@ oxygen, but the gage is just pegged FULL SCALE LOW.
 leak check.
 05 08 07 32 CC Columbia, Houston. I have a new LM weight for
 you whenever you're ready to copy.
-(_;_;:;: Ili.:T I) '1':_.I,,,I1:'/5
 05 08 07 _5 CMt' Not right now, Ron. l_emlnd me of it later,
 would you please?
 05 08 07 50 CC Roger. We'll stand by.
@@ -15949,8 +15777,6 @@ Over.
 05 09 56 ll CC Roger. Copy. Columbia. Thank you very much.
 END OF TAPE
 APOb[,O 11 A]R-TO-GROUNI) VOICI,: TRANgCRIP'PTON
-(GO:3/; NET 1) 'l':,p_, _h/I
-? _Lt-?,_!Jl/)O
 05 09 57 20 CC Columbia, Houston. It looks like you guys are
 so speedy on us that we're thinking about moving
 up Jettison time to about a GET of 130 plus 30,
@@ -16382,8 +16208,6 @@ due to a CDU overheating; and at about this time
 at AOS it looks like we're about to lose the
 platform.
 *** Three asterisks denote clipping of words and phrases.
-((fOr:l; Ni,:T ]) Tap_, 86/P
-(_', I ; ',4 :"J CMl' ...
 05 14 00 09 CC Apollo 11, liouston. Wc got the load iii. You
 can have the computer - -
 05 1_ 00 12 LMP 11. Are you through with the computer?
@@ -17027,8 +16851,6 @@ kept cross-checking the docking probe indicators.
 I got two barber poles indicating that the three
 capture latches - not capture latches, but the
 three ... latches had made, and we were soft
-((l,O,Cll NET ] ) q':,.pc 96/2
-I'ttg,,, !,27
 docked. And at that t'J]ne thc uit, uat, iou looked
 very stable. So, I went to CMO FREE, F_l_anccd
 back out the window and it still looked stable;
@@ -17183,7 +17005,6 @@ ence.
 be watching it down here.
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTZON
-Pa_c ',_1
 06 06 10 19 CC Apollo 11, this is Ilouston. We'd Ilks?yoLl to
 try acquisition on the high-gain antenna for
 us at pitch minus 90, yaw 270. Over.
@@ -17379,8 +17200,6 @@ least three spoons.
 (]607 43 58 CC Okay. Cream of chicken, three spoons.
 END OF TAPE
 APOLLO 11 AIR-TO-GROUND VOICE TRANSCRIPTION
-(GO;;,_J tl]',_P 1) T'tpe 98/_
-l",g_' ', V[
 I)(; 0'_ }t6 2k' CC Apo/Jo LJ, Lh[,q i:; Jlou:;Lon. t)vor.
 06 07 46 27 CMP 6o ahead.
 06 07 46 29 CC ll, we concur that having VERB 16, NOUE 20 up on
@@ -17636,7 +17455,6 @@ fiber-glass bags, zippered, and resea},ed around
 the outside, and placed in these rece]_tacles in
 the side of the command module. Thes_ are the
 two boxes. And as soon as we get onto the ship,
-(GOS[_ Nh"f 1) T,'Lp,' _100/'4
 I'm sure these boxes will immediately be t_'ans-
 ferred and delivery started to the Lunar Ieceiv-
 ing Laboratory. These boxes include the samples
@@ -17720,7 +17538,6 @@ By the equations we can predict that, _s I put
 this torque on it, it will in fact rotate this
 direction. Let's see how well this wo_ks out.
 *** Three asterisks denote clipping of words and phrases.
-((]O[MJ NI','I' 1) T,'Lpe lO0/)
 Pa_;e 5117
 06 11 47 53 LMP See that as I apply the torque this way, it's
 rotated this way.
@@ -17932,7 +17749,6 @@ ones_ and it's got - they lead into a - into
 the blue-stringed lead ones. Over.
 ??b OF TAP2
 APOLLO 11 AIR-T0-GROUND VOICE TRANSCRIPTION
-(GOSS Nl,:q'1) T;q_,?]01/1.
 Ib_e 5'u_
 06 12 23 24 CMP Okay. There's three of them, is that right?
 06 12 23 26 CC That's affirmative.
@@ -18007,7 +17823,6 @@ are going to be good to you. Our forecast is,
 iooks like it's holding good for the recovery
 area; it should be real fine out there. Presi-
 den!, Nixon, as he prepares to fly out to greet
-(_;r/_;NMT ]) Tape 1.01/-4
 Pr_,a.55)
 your returrl, predicted that within 31 years man
 will have visited at least one other planet
@@ -18248,7 +18063,6 @@ outs of batteries and RCS. Over.
 06 15 50 54 CDR Okay, Charlie. Ready to copy?
 06 15 50 56 CC Roger. Go ahead. Over.
 06 15 50 59 CDR Okay. BATT C, PYRO BATT A, and PYRO BATT B are
-37.0. RCS A, 51; B, 63; C, 63; D, 59. Go.
 06 15 51 14 CC Roger. Copy all that, Nell. And we got an
 entry PAD if you're ready to copy. Over.
 06 15 52 O0 LMP Houston, Apollo 11. Ready to copy. Over.
@@ -19409,7 +19223,6 @@ Over.
 07 13 39 04 CMP And that's all the ch_nges on that page. Ready
 for the next page?
 07 13 39 07 CC Roger. Go ahead, Mike.
-(Goss _E'r l) 'a_-_'llT/_
 07 13 39 12 CMP On your next page, _n compartment B1, we esti-
 mate about 15 percent of that food is remaining.
 In B2 we took PPK out of there and put trash in

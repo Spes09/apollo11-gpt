@@ -1,13 +1,8 @@
- Boy, I thought for a while there that some of
-those might get a little ... - ... I'd reset the
-program alarm in time for a ... out of there. l
-05 12 59 l0 CMP Will that one do? ... /
-05 12 59 48 LMP Are you staying in this inertial attitude? Let's
+12 59 48 LMP Are you staying in this inertial attitude? Let's
 Just leave it in REACQ then; it works Just like
 a charm.
 05 12 59 55 ClIP Yes, that's right.
 05 lB O0 09 CDR How about that?
-C('_lr'll'_l_kiTl I .... _ [_,l I lJ-lk t-
 Page 222 __ Day 6
 05 13 00 55 CDR Beautiful.
 05 13 00 59 CMP _05 and _04 - What's the matter with it? (Laughter)
@@ -215,8 +210,6 @@ to zero?
 05 15 06 43 LMP We got PROGRAM ALARM and an OPERATOR ERROR.
 05 15 06 46 MS (Laughter)
 05 15 06 47 CMP Christ. Give me the numbers, 1519 and what?
- II !i%11--1 _ ,_--
-_. ., i_l.l_ I IJr_l_
 Page 230 _ Day 6
 05 15 06 54 LMP It wonTt pass with that number.
 05 15 06 58 CDR 1511 - 357.
@@ -440,7 +433,6 @@ right.
 05 15 20 02 CDR Okay, for the GIMBAL DRIVE. Up, down, zero. Up,
 down, zero. Okay, standing by for P-AX, OFF, and
 the Y-AX, OFF -
- _. IPmm _' 'q'l !
  v, wr I_1_ IInL--
 Page 238 Day 6
 05 15 20 19 CDR MARK it.
@@ -471,7 +463,6 @@ passes.
 05 15 21 39 CDR DELTA-V THRUST A - -
 05 15 21 40 CMP NORMAL.
 Day (_ Page 239
-05 15 21 _1 CDR - - DEI_A-V - -
 05 15 21 42 _ TRANSLATION CONTROLLER, _.
 05 15 21 _B CDR - -- okay, DELTA-V THRUST A, NORMAL; stand by for
 a malfunction - it's not there. Very good.
@@ -555,7 +546,6 @@ ENGINE, OFF.
 05 15 26 21 CMP Okay?
 05 15 26 22 LMP Okay.
 05 15 26 23 CMP Let's look at what we go_. DELTA-V TRRUST A and
-_ B are OFF - -
 Page242 CONF!_r :: IAL 6
 05 15 26 26 LMP A and B are OFF.
 05 15 26 27 CMP - - SPS valves, CLOSED?
@@ -723,10 +713,7 @@ can get it out - -
 05 15 34 57 CDR Upside down; turn the camera upside down; then
 it'll look right.
 ###
-evel. Over.
-SC Okay. Is that a LM off phenomenon?
-CAPCOM 11, Houston. It looks like we'll
-have to think a little more about that, whether it's a LM off
+whether it's a LM off
 or some effect of being out of lunar orbit, so we don't know,
 so we'll have to puzzle before we can get a better answer.
 SC Well, if the systems guys have
@@ -3208,19 +3195,7 @@ in the post-recovery news conference have left the control
 center, and the post-recovery news conference will begin
 within the next few minutes in the MSC building 1 auditorium.
 NASA -- MSC
-going to say, M/ke?
-06 14 05 01 CMP You'll have - YoU'll have fun at the press con-
-ference after this shift then, won't you?
-06 14 05 06 CC It's 2:30. Everybody will be asleep. I going to
-sneak off through the back way.
-06 14 05 13 CMP Okay. I was Just wondering how everything is going
-at the home front. All the wives and kids in one
-piece?
-06 14 05 19 CC Roger. Sure are. Everything's doing fine. All
-the gals are having a little party tonight, as
-far as I know.
-06 14 05 27 CMP Oh, good. Glad to hear it.
-06 14 20 40 CC Apollo ll, Houston. I was Just reading some of
+pollo ll, Houston. I was Just reading some of
 the transcripts of earlier today about this ear-
 lier PTC that we attempted, and when you keyed
 into VERB 24 and did the two ENTER's, it took
@@ -3337,7 +3312,6 @@ outs of batteries and RCS. Over.
 06 15 50 54 CDR Okay, Charlie. Ready to copy?
 06 15 50 56 CC Roger. Go ahead. Over.
 06 15 50 59 CDR Okay. BATT C, PYRO BATT A, and PYRO BATT B are
-37.0. RCS A, 51; B, 63; C, 63; D, 59. Go.
 06 15 51 14 CC Roger. Copy all that, Nell. And we got an
 entry PAD if you're ready to copy. Over.
 06 15 52 O0 LMP Houston, Apollo 11. Ready to copy. Over.
@@ -4498,7 +4472,6 @@ Over.
 07 13 39 04 CMP And that's all the ch_nges on that page. Ready
 for the next page?
 07 13 39 07 CC Roger. Go ahead, Mike.
-(Goss _E'r l) 'a_-_'llT/_
 07 13 39 12 CMP On your next page, _n compartment B1, we esti-
 mate about 15 percent of that food is remaining.
 In B2 we took PPK out of there and put trash in
