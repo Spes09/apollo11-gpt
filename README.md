@@ -61,23 +61,6 @@ makemore/                 makemore lecture code, bigram baseline
 logs/experiment_log.md    date, change, seed, result for every run
 ```
 
-## Roadmap
-
-| Week | Focus | Checkpoint |
-|------|-------|-----------|
-| 1 | Foundations and data: micrograd, makemore 1-3, clean the transcripts, bigram baseline | Cleaned dataset, data write-up, baseline loss |
-| 2 | Baseline transformer from "Let's build GPT", rewritten from memory, fixed seeds, plus training setup (checkpointing, mixed precision, LR schedule, loss curves) | Beats the bigram, trusted baseline, loss plot, 3 samples |
-| 3 | Ablations, one variable at a time (layers, context length) | Results table with interpretation |
-| 4 | Write-up, polished repo, reproduce script | README or blog post, short pitch |
-
-### Week 1 checklist
-
-- [x] micrograd lecture
-- [x] Download and extract the transcripts
-- [x] Clean text, log decisions
-- [ ] makemore parts 1-3
-- [ ] Bigram baseline loss
-
 ## Results
 
 _Nothing to report yet. Baseline loss, model sizes and ablation tables will go here._
