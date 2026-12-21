@@ -1,1 +1,4 @@
 pypdf
+torch
+numpy
+matplotlib
